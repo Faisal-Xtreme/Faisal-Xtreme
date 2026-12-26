@@ -1,4 +1,4 @@
-Hi, I'm Md Faisal Ansari
+Hi, I'm Faisal
 
 I'm a third-year B.Tech CSE student at Manipal University Jaipur, specializing in AI and ML. I mostly work on machine learning projects and like taking a model all the way from raw data to something people can actually use.
 
