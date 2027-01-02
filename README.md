@@ -4,6 +4,10 @@ I'm a third-year B.Tech CSE student at Manipal University Jaipur, specializing i
 
 These days I'm spending most of my time on deep learning with PyTorch and on search/question-answering systems. I'm also looking for an ML internship for summer 2027.
 
+Portfolio
+
+[faisal-10faisal.vercel.app](https://faisal-10faisal.vercel.app)
+
 Tools I use
 
 Python, C++, SQL, PyTorch, scikit-learn, pandas, NumPy, FastAPI, Streamlit, Git, Linux
